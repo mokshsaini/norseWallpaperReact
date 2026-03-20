@@ -1,0 +1,25 @@
+#root {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 80vw;
+  border-radius: 1rem;
+  padding: 0.5rem;
+  /* background-color: bisque; */
+  background-color: #eeeeee;
+  margin-bottom: 30vh;
+}
+
+.wallpapers{
+    color: aqua;
+    background-position: center;
+    background-size: cover;
+    /* background-attachment: fixed; */     /* not required here as it will make the image appear for whole viewport and is used generally when we set background image for body */
+    background-repeat: no-repeat;
+    border: none;
+    padding: 1rem;
+    border-radius: 1rem;
+    cursor: pointer;
+    width: 110.55px;
+    height: 47.44px;
+}
